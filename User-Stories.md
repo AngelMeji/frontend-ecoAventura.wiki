@@ -347,7 +347,10 @@ This section contains the User Stories (US) for the **EcoAventura** project, str
 | Basic and Legal Information | As a user, I want to access the platform’s institutional and legal information to learn about its policies and the people in charge. |
 | *Acceptance Criteria* | - Footer with links to: About Us, Terms and Conditions, and Privacy Policy.<br>- "About Us" section with the project's mission, vision, and objectives.<br>- Cookie consent banner upon first visit.<br>- Legible static text pages compliant with Habeas Data regulations. |
 
-<img width="1440" height="400" alt="image" src="https://github.com/user-attachments/assets/footer-legal-mockup-placeholder" />
+<img width="795" height="761" alt="image" src="https://github.com/user-attachments/assets/6443d4e3-50fb-439d-8507-4621fb8efe91" />
+<img width="709" height="879" alt="image" src="https://github.com/user-attachments/assets/a1f8e82e-9a14-4c1f-962b-74fd89f15f3d" />
+<img width="718" height="895" alt="image" src="https://github.com/user-attachments/assets/67ea47ac-8ebe-4d26-86ce-8576f3997d46" />
+
 
 | Criterion | Review |
 | :--- | :--- |
