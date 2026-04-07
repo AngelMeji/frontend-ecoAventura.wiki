@@ -234,8 +234,11 @@ This section contains the User Stories (US) for the **EcoAventura** project, str
 | Control Dashboard | As an administrator, I want to manage users to maintain the quality of the platform. |
 | *Acceptance Criteria* | - Complete list of users and roles.<br>- Option to hide inappropriate comments.<br>- Approval of applications from new tourism partners. |
 
-<img width="1672" height="287" alt="image" src="https://github.com/user-attachments/assets/85fc2e03-f7ee-4768-8021-168d8dfc1642" />
-<img width="1388" height="250" alt="image" src="https://github.com/user-attachments/assets/6373adef-b12f-40a1-be36-5470ea970300" />
+<img width="1000" height="294" alt="image" src="https://github.com/user-attachments/assets/b3d87d7d-e950-4bcb-8f07-678b6d3758fa" />
+<img width="966" height="140" alt="image" src="https://github.com/user-attachments/assets/176bc420-04b2-4e29-af62-10efa7e76d3e" />
+
+
+
 
 | Criterion | Review |
 | :--- | :--- |
