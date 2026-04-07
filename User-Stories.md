@@ -101,7 +101,8 @@ This section contains the User Stories (US) for the **EcoAventura** project, str
 | Search Filters | As a user, I want to filter sites by category to quickly find what I'm looking for. |
 | *Acceptance Criteria* | - Dynamic filters based on actual categories (Glamping, Hiking, etc.).<br>- Instant refresh of the list when selecting categories.<br>- Optimal performance on mobile devices. |
 
-<img width="911" height="433" alt="image" src="https://github.com/user-attachments/assets/f9116af7-2548-4042-8002-3a5ee8ccc358" />
+<img width="946" height="399" alt="image" src="https://github.com/user-attachments/assets/12e561d0-f18e-4759-a61a-163c8dba25a0" />
+
 
 
 
