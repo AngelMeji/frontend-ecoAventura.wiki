@@ -16,7 +16,7 @@
 
 ## Class Diagram
 
-<img width="1600" height="700" alt="image" src="https://github.com/user-attachments/assets/b40a6b60-3595-419b-ae9f-3e031c7e8dca" />
+<img width="1800" height="500" alt="image" src="https://github.com/user-attachments/assets/b40a6b60-3595-419b-ae9f-3e031c7e8dca" />
 
 # Architectural Style (Monolith, Microservices)
 
