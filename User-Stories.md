@@ -236,7 +236,8 @@ This section contains the User Stories (US) for the **EcoAventura** project, str
 
 <img width="1000" height="294" alt="image" src="https://github.com/user-attachments/assets/b3d87d7d-e950-4bcb-8f07-678b6d3758fa" />
 <img width="966" height="140" alt="image" src="https://github.com/user-attachments/assets/176bc420-04b2-4e29-af62-10efa7e76d3e" />
-<img width="1667" height="277" alt="image" src="https://github.com/user-attachments/assets/37ca147c-8c5c-4c4d-b281-783fb079c9b5" />
+<img width="609" height="264" alt="image" src="https://github.com/user-attachments/assets/370a1e9a-5069-4779-b64f-55afe5fa6da4" />
+
 
 
 
