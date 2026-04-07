@@ -124,7 +124,8 @@ This section contains the User Stories (US) for the **EcoAventura** project, str
 | Geographic Location | As a user, I want to view locations on an interactive map to plan my route. |
 | *Acceptance Criteria* | - Interactive map (Leaflet) with markers for each destination.<br>- Informative popups when clicking on the markers.<br>- Smooth zoom and scroll functions. |
 
-<img width="1716" height="776" alt="image" src="https://github.com/user-attachments/assets/128d2e6f-c13e-4570-b584-7a66f46ceb52" />
+<img width="1264" height="549" alt="image" src="https://github.com/user-attachments/assets/dd6ff0ed-a2c9-4825-a9b8-898c9ad21903" />
+
 
 
 | Criterion | Review |
