@@ -79,7 +79,8 @@ This section contains the User Stories (US) for the **EcoAventura** project, str
 | Site View | As a user, I want to see a list of ecotourism sites in Risaralda with their photos and descriptions. |
 | *Acceptance Criteria* | - List of cards including an image, title, and short description.<br>- Display of categories for each site.<br>- Access to full details of the location upon clicking. |
 
-<img width="1386" height="903" alt="image" src="https://github.com/user-attachments/assets/8749e572-c54f-4bb4-a394-e4203f31cc16" />
+<img width="1285" height="529" alt="image" src="https://github.com/user-attachments/assets/1d7449a4-63ad-4099-9f55-8ad2b69b12fd" />
+
 
 | Criterion | Review |
 | :--- | :--- |
@@ -99,7 +100,8 @@ This section contains the User Stories (US) for the **EcoAventura** project, str
 | Search Filters | As a user, I want to filter sites by category to quickly find what I'm looking for. |
 | *Acceptance Criteria* | - Dynamic filters based on actual categories (Glamping, Hiking, etc.).<br>- Instant refresh of the list when selecting categories.<br>- Optimal performance on mobile devices. |
 
-<img width="1730" height="450" alt="image" src="https://github.com/user-attachments/assets/8144e5ec-00b3-4052-b01a-cfb65521cedf" />
+<img width="1279" height="348" alt="image" src="https://github.com/user-attachments/assets/a6fade26-3ab1-43e1-b42a-0c29c654fa06" />
+
 
 | Criterion | Review |
 | :--- | :--- |
