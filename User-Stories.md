@@ -6,24 +6,24 @@ This section contains the User Stories (US) for the **EcoAventura** project, str
 
 ## User Story Index
 
-| ID | Story | Summary | Category |
+| ID | Story | Summary | Responsible |
 | :--- | :--- | :--- | :--- |
-| [**HU001**](#hu001---registration-and-login) | Registration and Login | Access to the system and user profile. | Authentication |
-| [**HU002**](#hu002---password-recovery) | Password Recovery | Secure password reset via email. | Authentication |
-| [**HU003**](#hu003---exploration-of-ecotourism-destinations) | Destination Exploration | List of sites with photos and descriptions. | Navigation |
-| [**HU004**](#hu004---filters-by-category) | Category Filters | Efficient search by dynamic categories. | Navigation |
-| [**HU005**](#hu005---interactive-map-and-geolocation) | Interactive Map | Geographic display of destinations. | Navigation |
-| [**HU006**](#hu006---save-favorite-places) | Save Favorite Places | Personalized list of points of interest. | Interaction |
-| [**HU007**](#hu007---ratings-and-reviews) | Ratings and Reviews | Community rating and review system. | Interaction |
-| [**HU008**](#hu008---virtual-assistant-chatbot-ai) | Virtual Assistant (AI) | Chatbot to answer questions in real time. | Interaction |
-| [**HU009**](#hu009---review-moderation) | Review Moderation | Comment management by administrators. | Administration |
-| [**HU010**](#hu010---management-panel) | Moderation Panel | Tools for managing users and partners. | Administration |
-| [**HU011**](#hu011---location-management-and-image-optimization) | Location Management | Creation of destinations with photo optimization. | Administration |
-| [**HU012**](#hu012---visit-statistics) | Visit Statistics | Popularity metrics and trends. | Administration |
-| [**HU013**](#hu013---notifications) | Notifications | Custom alerts regarding statuses and requests. | System |
-| [**HU014**](#hu014---multi-platform-web-and-mobile) | Multi-platform | Synchronized access and responsive design. | System |
-| [**HU015**](#hu015---accessibility-and-inclusion) | Accessibility and Inclusion | WCAG standards for users with disabilities. | System |
-| [**HU016**](#hu016---institutional-and-legal-information) | Institutional and Legal Information | Access to policies, cookies, and project data. | System |
+| [**HU001**](#hu001---registration-and-login) | Registration and Login | Access to the system and user profile. | Jose Angel |
+| [**HU002**](#hu002---password-recovery) | Password Recovery | Secure password reset via email. | Jose Angel |
+| [**HU003**](#hu003---exploration-of-ecotourism-destinations) | Destination Exploration | List of sites with photos and descriptions. | Carlos Daniel |
+| [**HU004**](#hu004---filters-by-category) | Category Filters | Efficient search by dynamic categories. | Carlos Daniel |
+| [**HU005**](#hu005---interactive-map-and-geolocation) | Interactive Map | Geographic display of destinations. | Carlos Daniel |
+| [**HU006**](#hu006---save-favorite-places) | Save Favorite Places | Personalized list of points of interest. | Maikel Tamayo |
+| [**HU007**](#hu007---ratings-and-reviews) | Ratings and Reviews | Community rating and review system. | Jose Angel |
+| [**HU008**](#hu008---virtual-assistant-chatbot-ai) | Virtual Assistant (AI) | Chatbot to answer questions in real time. | Maikel Tamayo |
+| [**HU009**](#hu009---review-moderation) | Review Moderation | Comment management by administrators. | Carlos Daniel |
+| [**HU010**](#hu010---management-panel) | Moderation Panel | Tools for managing users and partners. | Jose Angel |
+| [**HU011**](#hu011---location-management-and-image-optimization) | Location Management | Creation of destinations with photo optimization. | Jose Angel |
+| [**HU012**](#hu012---visit-statistics) | Visit Statistics | Popularity metrics and trends. | Carlos Daniel |
+| [**HU013**](#hu013---notifications) | Notifications | Custom alerts regarding statuses and requests. | Maikel Tamayo |
+| [**HU014**](#hu014---multi-platform-web-and-mobile) | Multi-platform | Synchronized access and responsive design. | Maikel Tamayo |
+| [**HU015**](#hu015---accessibility-and-inclusion) | Accessibility and Inclusion | WCAG standards for users with disabilities. | Maikel Tamayo |
+| [**HU016**](#hu016---institutional-and-legal-information) | Institutional and Legal Information | Access to policies, cookies, and project data. | Maikel Tamayo |
 
 ---
 
