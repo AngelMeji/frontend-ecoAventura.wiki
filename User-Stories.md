@@ -11,7 +11,7 @@ This section contains the User Stories (US) for the **EcoAventura** project, str
 | [**HU001**](#hu001---registration-and-login) | Registration and Login | Access to the system and user profile. | Authentication |
 | [**HU002**](#hu002---password-recovery) | Password Recovery | Secure password reset via email. | Authentication |
 | [**HU003**](#hu003---exploration-of-ecotourism-destinations) | Destination Exploration | List of sites with photos and descriptions. | Navigation |
-| [**HU004**](#hu004---category-filters) | Category Filters | Efficient search by dynamic categories. | Navigation |
+| [**HU004**](#hu004---filters-by-category) | Category Filters | Efficient search by dynamic categories. | Navigation |
 | [**HU005**](#hu005---interactive-map-and-geolocation) | Interactive Map | Geographic display of destinations. | Navigation |
 | [**HU006**](#hu006---save-favorite-places) | Save Favorite Places | Personalized list of points of interest. | Interaction |
 | [**HU007**](#hu007---ratings-and-reviews) | Ratings and Reviews | Community rating and review system. | Interaction |
