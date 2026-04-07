@@ -283,7 +283,8 @@ This section contains the User Stories (US) for the **EcoAventura** project, str
 | Platform Metrics | As an administrator, I want to view statistics on the most visited sites and comments. |
 | *Acceptance Criteria* | - Dashboard with visit graphs/statistics.<br>- Filters by category and popularity.<br>- Recent comments section. |
 
-<img width="905" height="405" alt="image" src="https://github.com/user-attachments/assets/26072f00-393c-4a6a-bf97-f989d44fb989" />
+<img width="974" height="381" alt="image" src="https://github.com/user-attachments/assets/15b0371d-82d5-44a8-9ab0-9ba5e2bb2629" />
+
 
 
 | Criterion | Review |
