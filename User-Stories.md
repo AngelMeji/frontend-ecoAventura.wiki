@@ -210,7 +210,8 @@ This section contains the User Stories (US) for the **EcoAventura** project, str
 | Content Monitoring | As an administrator, I want to moderate reviews to ensure that feedback is constructive and respectful. |
 | *Acceptance Criteria* | - List of reported or recent reviews.<br>- Option to hide inappropriate reviews.<br>- The user who posted the comment receives a notification if their comment is hidden. |
 
-<img width="1682" height="478" alt="image" src="https://github.com/user-attachments/assets/5b0a03af-8e72-42d3-b249-e0396f06dfcc" />
+<img width="1666" height="227" alt="image" src="https://github.com/user-attachments/assets/1a082e37-ba85-465a-97be-03a590e665c5" />
+
 
 | Criterion | Review |
 | :--- | :--- |
