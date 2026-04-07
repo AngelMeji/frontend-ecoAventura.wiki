@@ -2,7 +2,7 @@
 
 ## Component Diagram:
 
-<img width="1800" height="1000" alt="image" src="https://github.com/user-attachments/assets/37250354-70a2-479a-b421-20af3767fdfe" />
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/37250354-70a2-479a-b421-20af3767fdfe" />
 
 ## Deployment Diagram
 
@@ -16,7 +16,7 @@
 
 ## Class Diagram
 
-<img width="1800" height="788" alt="image" src="https://github.com/user-attachments/assets/b40a6b60-3595-419b-ae9f-3e031c7e8dca" />
+<img width="1600" height="728" alt="image" src="https://github.com/user-attachments/assets/b40a6b60-3595-419b-ae9f-3e031c7e8dca" />
 
 # Architectural Style (Monolith, Microservices)
 
