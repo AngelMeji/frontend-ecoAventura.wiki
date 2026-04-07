@@ -211,6 +211,8 @@ This section contains the User Stories (US) for the **EcoAventura** project, str
 | *Acceptance Criteria* | - List of reported or recent reviews.<br>- Option to hide inappropriate reviews.<br>- The user who posted the comment receives a notification if their comment is hidden. |
 
 <img width="703" height="222" alt="image" src="https://github.com/user-attachments/assets/4e5d970a-a590-4d22-b664-328a17166579" />
+<img width="726" height="122" alt="image" src="https://github.com/user-attachments/assets/c1bf37e6-3ed4-4347-a0ac-d52c340fd39d" />
+
 
 
 
